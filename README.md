@@ -80,7 +80,7 @@
   <summary><h3>:zap: Recent GitHub Activity</h3></summary>
   
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#7](https://github.com/viascom/openfeature-editor/pull/7) in [viascom/openfeature-editor](https://github.com/viascom/openfeature-editor)
+1. 🎉 Merged PR [#191](https://github.com/viascom/spring-boot-starter-maintenance/pull/191) in [viascom/spring-boot-starter-maintenance](https://github.com/viascom/spring-boot-starter-maintenance)
 <!--END_SECTION:activity-->
 
 </details>
