@@ -80,7 +80,7 @@
   <summary><h3>:zap: Recent GitHub Activity</h3></summary>
   
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#191](https://github.com/viascom/spring-boot-starter-maintenance/pull/191) in [viascom/spring-boot-starter-maintenance](https://github.com/viascom/spring-boot-starter-maintenance)
+1. 💪 Opened PR [#358](https://github.com/viascom/aluna-spring-boot-starter/pull/358) in [viascom/aluna-spring-boot-starter](https://github.com/viascom/aluna-spring-boot-starter)
 <!--END_SECTION:activity-->
 
 </details>
